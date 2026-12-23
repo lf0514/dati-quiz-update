@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.1",
-  "apkUrl": "https://aka.doubaocdn.com/s/qaVLeddSAB",
-  "notes": "占位，稍后更新为最新版"
+  "versionCode": 10,
+  "versionName": "1.5.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/TGshVvCkIv",
+  "notes": "1. 首页可搜索试卷；错题本可搜索 + 错题重练\n2. 多文档导入可选合并成一份或每份单独成卷；导入前可预览/删题\n3. 一键切智谱免费模型；编辑本题里可让 AI 直接填标准答案\n4. 材料题共享材料自动带入每小题\n5. 设置里新增检查更新"
 }
